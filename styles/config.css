@@ -1,0 +1,5 @@
+:root {
+    /* sections height */
+    --bodyH: 400vh;
+    --scrollH: calc(var(--bodyH) - 100vh);
+}

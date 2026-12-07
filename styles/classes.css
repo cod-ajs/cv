@@ -1,0 +1,49 @@
+/* position */
+.absolute {
+    position: absolute;
+}
+
+.relative {
+    position: relative;
+}
+
+.fixed {
+    position: fixed;
+}
+
+/* size */
+.max {
+    width: 100%;
+    height: 100%;
+}
+
+.maxVP {
+    width: 100vw;
+    height: 100vh;
+}
+
+/* z layers */
+
+.z1 {
+    z-index: 1;
+}
+
+.z2 {
+    z-index: 2;
+}
+
+/* flex */
+.FCenter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* TEMP */
+.TEXT {
+    font-size: 60px;
+}
+
+.BACK {
+    background-color: rgba(255, 255, 255, 0.61);
+}

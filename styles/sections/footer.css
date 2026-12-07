@@ -1,0 +1,4 @@
+footer {
+    top: calc(var(--scrollH) + 100vh);
+    border: 3px solid green;
+}
