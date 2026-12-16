@@ -1,8 +1,11 @@
 const levelVersion = "ab527cb8a887fcc81bc1946b23739d3e06b6288e"
-const serverUrl = `https://cdn.jsdelivr.net/gh/cod-ajs/lev@${levelVersion}`
+const latestVersion = "latest"
+
+const serverUrl = `https://cdn.jsdelivr.net/gh/cod-ajs/lev@${latestVersion}`
 
 let helpers = [
     "reactive",
+    "scroll"
 ]
 
 export const init = async () => {
