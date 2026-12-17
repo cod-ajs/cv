@@ -1,7 +1,5 @@
-const levelVersion = "ab527cb8a887fcc81bc1946b23739d3e06b6288e"
-const latestVersion = "latest"
-
-const serverUrl = `https://cdn.jsdelivr.net/gh/cod-ajs/lev@${latestVersion}`
+const version = "282ab0670ee8223e352adfe256f5803114ea333f" 
+const serverUrl = `https://cdn.jsdelivr.net/gh/cod-ajs/lev@${version}`
 
 let helpers = [
     "reactive",

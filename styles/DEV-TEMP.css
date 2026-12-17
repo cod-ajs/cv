@@ -1,16 +1,8 @@
-.vsMode {
+.alertBox {
     top: 0;
     width: auto;
     height: 40px;
     padding: 0 40px;
     font-size: 20px;
     border: 1px solid red;
-}
-
-.vsMode-local {
-    color: red;
-}
-
-.vsMode-remote {
-    color: gray;
 }
